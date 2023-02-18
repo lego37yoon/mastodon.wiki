@@ -9,6 +9,8 @@ S'more is a fediverse instance serviced by [paperbox](https://paperbox.pe.kr), f
 - Various custom themes
   - Default theme with Maruburi(serif style Korean font), `light` and `dark` variant
   - Default theme with RIDIBatang(serif style Korean font), `light` and `dark` variant
+- Different font
+  - Use IBM Plex Sans KR instead of Roboto
 
 Looking for custom CSS applied in S'more instance? See [GitHub Gist](https://gist.github.com/lego37yoon/97436b9ea588c220602a9ad3be908895)
 
